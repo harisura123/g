@@ -1,0 +1,187 @@
+
+@media screen and (max-width: 570px){
+.HeaderContainer1{
+    background-color: green;
+    display: flex;
+    flex-direction: row;
+    height: 11vh;
+    min-width: 100%;
+    background-size: cover;
+    position: fixed;
+}
+
+.HeaderContainer2{
+    background-color: #fff;
+    height: 10vh;
+    min-width: 100%;
+    background-size: cover;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.HeaderContainer3{
+    width: 10vw;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.HeaderText{
+    color: #1b1c1b;
+}
+
+.HeaderContainer4{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    list-style: none;
+    display: none;
+}
+
+.HeaderLi{
+    padding: 10px;
+    color: #4b4d4a;
+    font-size: 20px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.HeaderLi:hover{
+    color: green;
+    font-size: 21px;
+    text-decoration: underline;
+}
+
+.active-link{
+    color: yellowgreen;
+}
+
+.HeaderButton{
+    display: none;
+}
+
+.HeaderText{
+    color: #1b1c1b;
+}
+
+.HeaderIconBtn{
+    background-color: #dbded9;
+    height: 5vh;
+    width: 3vw;
+    background-size: cover;
+    border: 1px solid #dbded9;
+    border-radius: 2px;
+    margin: 5px;
+    font-size: 15px;
+    color: green;
+    cursor: pointer;
+}
+
+.HeaderIconBtn:hover{
+    background-color: green;
+    height: 5vh;
+    width: 3vw;
+    background-size: cover;
+    border: 1px solid green;
+    border-radius: 2px;
+    margin: 5px;
+    font-size: 15px;
+    color: #dbded9;
+}
+}
+
+
+@media screen and (min-width: 900px){
+.HeaderContainer1{
+    background-color: green;
+    display: flex;
+    flex-direction: row;
+    height: 11vh;
+    min-width: 95vw;
+    background-size: cover;
+    position: fixed;
+}
+
+.HeaderContainer2{
+    background-color: white;
+    height: 10vh;
+    width: 100vw;
+    background-size: cover;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.HeaderContainer3{
+    width: 10vw;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.HeaderText{
+    color: #1b1c1b;
+}
+
+.HeaderContainer4{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    list-style: none;
+}
+
+.HeaderLi{
+    padding: 10px;
+    color: #4b4d4a;
+    font-size: 20px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.HeaderLi:hover{
+    color: green;
+    font-size: 21px;
+    text-decoration: underline;
+}
+
+.active-link{
+    color: yellowgreen;
+}
+
+.HeaderButton{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.HeaderText{
+    color: #1b1c1b;
+}
+
+.HeaderIconBtn{
+    background-color: #dbded9;
+    height: 5vh;
+    width: 3vw;
+    background-size: cover;
+    border: 1px solid #dbded9;
+    border-radius: 2px;
+    margin: 5px;
+    font-size: 15px;
+    color: green;
+    cursor: pointer;
+}
+
+.HeaderIconBtn:hover{
+    background-color: green;
+    height: 5vh;
+    width: 3vw;
+    background-size: cover;
+    border: 1px solid green;
+    border-radius: 2px;
+    margin: 5px;
+    font-size: 15px;
+    color: #dbded9;
+}
+}

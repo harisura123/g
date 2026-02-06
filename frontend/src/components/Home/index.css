@@ -1,0 +1,525 @@
+.HomeContainer1{
+    min-height: 100vh;
+    min-width: 95vw;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    padding-top: 100px;
+}
+
+.HomeContainer2{
+    background-color: white;
+    height: 60vh;
+    min-width: 95vw;
+    background-size: cover;
+    display: flex;
+    flex-direction: row;
+}
+
+.VegImage{
+    height: 60vh;
+    width: 30vw;
+}
+
+.HomeContainer3{
+    background-color: transparent;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    animation: HomeContainer3Key 1s 1s 2 alternate;
+}
+
+@keyframes HomeContainer3Key{
+    from {
+        transform: translateY(50px)
+    }
+    to{
+        transform: translateY(-50px);
+    }
+}
+
+.HomeText1{
+    text-align: center;
+    font-size: 25px;
+    color: #1b1c1b;
+}
+
+.HomeText2{
+    color: #666967;
+    text-align: center;
+    font-size: 15px;
+}
+
+.HomeSpan1{
+    color:green;
+}
+
+.FruitsImage{
+    height: 40vh;
+    width:25vw;
+    align-self: center;
+}
+
+.ShopBtnHome{
+    background-color: transparent;
+    height: 8vh;
+    width: 10vw;
+    background-size: cover;
+    color: green;
+    border-radius: 10px;
+    border: 2px solid green;
+    cursor: pointer;
+}
+
+.ShopBtnHome:hover{
+    background-color: green;
+    cursor: pointer;
+    height: 8vh;
+    width: 10vw;
+    background-size: cover;
+    color: white;
+    border-radius: 10px;
+    border: 2px solid green;
+}
+
+.FeaturesContainer{
+    background-color: #edebeb;
+    min-height: 30vh;
+    min-width: 95vw;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    box-shadow: 0px 0px 10px 0px green;
+    animation: borderLight 3s 0s infinite alternate;
+}
+
+@keyframes borderLight{
+    0%{
+        box-shadow: 0px 0px 10px 0px red;
+    }
+    20%{
+        box-shadow: 0px 0px 10px 0px gold;
+    }
+    50%{
+        box-shadow: 0px 0px 10px 0px blue;
+    }
+    100%{
+        box-shadow: 0px 0px 10px 0px green;
+    }
+}
+
+.FeaturesContainerProducts{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: green;
+    border: 2px dotted black;
+    border-top-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    padding-left: 10px;
+}
+
+.FeaturesContainerProducts button{
+    background-color: orange;
+    border: 2px solid orange;
+    border-radius: 50px;
+    width: 50px;
+    height: 50px;
+    margin-right: 10px;
+    cursor: pointer;
+    animation: FeaturesContainerProductsBtn 2s 1s infinite alternate;
+}
+
+@keyframes FeaturesContainerProductsBtn{
+    from{
+        transform: scale(1.1);
+    }
+    to{
+        transform: scale(1);
+    }
+}
+
+.FeaturesContainerProducts button:hover{
+    background-color: #ffffff;
+    border: 2px solid orange;
+    color: orange;
+    border-radius: 50px;
+    width: 50px;
+    height: 50px;
+    margin-right: 10px;
+}
+
+.FeaturesCardContainer{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    align-self: center;
+    /*animation: FeaturesCardContainerKey 2s 1s  2 alternate;*/
+}
+
+@keyframes FeaturesCardContainerKey{
+    from{
+        transform: translateY(50px);
+    }
+    to{
+        transform: translateY(-50px);
+    }
+}
+
+.FeaturesCardContainerCategory{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    align-self: center;
+}
+
+.FeaturesContainer h1{
+    color: black;
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.FeaturesTitle{
+    background-color: green;
+    color: #ffffff;
+    font-size: 20px;
+    background-size: cover;
+    padding: 10px;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-top-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+    border: 2px dotted black;
+    animation: FeaturesLight 2s 2s infinite alternate;
+}
+
+@keyframes FeaturesLight {
+    0%{
+        border: 2px dotted black;
+    }
+    21%{
+        border: 2px dashed yellow;
+    }
+    50%{
+        border: 2px dotted red;
+    }
+    100%{
+        border: 2px dashed white;
+    }
+}
+
+.FeaturesCardDetailsCategory{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    background-size: cover;
+    width: 20vw;
+    margin: 10px;
+    padding: 10px;
+    height: 52vh;
+    border-radius: 6px;
+}
+
+.FeaturesCardDetailsCategory:hover{
+    box-shadow: 0px 0px 10px 0px green;
+    cursor: pointer;
+    animation: FeaturesBorderIdeal 1s 1s infinite alternate;
+}
+
+.FeaturesCardDetails{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    background-size: cover;
+    width: 20vw;
+    margin: 10px;
+    padding: 10px;
+    height: 52vh;
+    border-radius: 6px;
+}
+
+.FeaturesCardDetails:hover{
+    box-shadow: 0px 0px 10px 0px green;
+    cursor: pointer;
+    animation: FeaturesBorderIdeal 1s 1s infinite alternate;
+}
+
+.FeaturesBorder{
+    border: 1.5px solid grey;
+    width: 18vw;
+    padding: 10px;
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+@keyframes FeaturesBorderIdeal{
+    0%{
+        box-shadow: 0px 0px 10px 0px green;
+
+    }
+    21%{
+        box-shadow: 0px 0px 10px 0px orange;
+    }
+    50%{
+        box-shadow: 0px 0px 10px 0px red;
+    }
+    100%{
+        box-shadow: 0px 0px 10px 0px blue;
+    }
+}
+
+.FeaturesImg{
+    height: 100px;
+    width: 100px;
+    align-self: center;
+}
+
+.FeaturesCardDetailsCategory h1{
+    font-size: 20px;
+}
+
+.FeaturesCardDetailsCategory p{
+    font-size: 14px;
+    color: #7d7574;
+}
+
+.FeaturesCardDetailsCategory button{
+    font-size: 20px;
+    background-color: transparent;
+    height: 5.5vh;
+    width: 10vw;
+    background-size: cover;
+    border: 2px solid black;
+    align-self: flex-start;
+    border-radius: 6px;
+    color: black;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.FeaturesCardDetailsCategory button:hover{
+    font-size: 20px;
+    background-color: green;
+    height: 5.5vh;
+    width: 10vw;
+    background-size: cover;
+    border: 2px solid green;
+    align-self: flex-start;
+    border-radius: 6px;
+    color: #ffffff;
+    font-size: 15px;
+}
+
+
+.FeaturesBorder h1{
+    font-size: 20px;
+    text-align: center;
+}
+
+.FeaturesBorder p{
+    font-size: 14px;
+    color: #7d7574;
+    text-align: center;
+}
+
+.FeaturesBorder button{
+    background-color: transparent;
+    height: 5.5vh;
+    width: 10vw;
+    background-size: cover;
+    border: 2px solid black;
+    border-radius: 6px;
+    color: black;
+    font-size: 15px;
+}
+
+.FeaturesBorder button:hover{
+    background-color: green;
+    height: 5.5vh;
+    width: 10vw;
+    background-size: cover;
+    border: 2px solid green;
+    border-radius: 6px;
+    color: #ffffff;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.FooterContainer{
+    background-color: white;
+    background-size: cover;
+    display: flex;
+    flex-direction: row;
+    box-shadow: 0px 0px 1px 0px gray;
+    padding-top: 20px;
+}
+
+.FooterCard1{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    background-size: cover;
+    height: 40vh;
+    width: 25vw;
+    padding: 10px;
+}
+
+.FooterCardDetails1{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.FooterCardDetails1 h1{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    color: #1b1c1b;
+}
+
+.FooterCardDetails1 p{
+    color: #666262;
+    font-size: 14px;
+}
+
+.FooterCard2{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding: 10px;
+}
+
+.FooterCard4{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding: 10px;
+    width: 23vw;
+    margin-left: 40px;
+}
+
+.FooterCard4 p{
+    color: #666262;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 2%;
+}
+
+.FooterCard4 input{
+    background-color: #edebeb;
+    background-size: cover;
+    width: 20vw;
+    border-radius: 8px;
+    border: 2px solid #edebeb;
+    height: 8vh;
+    color: black;
+    font-size: 20px;
+    padding-left: 5px;
+}
+
+.FooterCard4 button{
+    background-color: transparent;
+    background-size: cover;
+    width: 10vw;
+    border-radius: 8px;
+    border: 2px solid #1b1c1b;
+    height: 8vh;
+    color: #1b1c1b;
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.FooterCard4 button:hover{
+    background-color: #1b1c1b;
+    background-size: cover;
+    width: 10vw;
+    border-radius: 8px;
+    border: 2px solid #1b1c1b;
+    height: 8vh;
+    color: #ffffff;
+    font-size: 20px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.FooterCardLi{
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    color: #666262;
+    font-size: 14px;
+    padding: 4px;
+    cursor: pointer;
+}
+
+.FooterCardLi:hover{
+    color: green;
+}
+
+.FooterCardLis{
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    color: #666262;
+    font-size: 14px;
+    padding: 4px;
+    cursor: pointer;
+}
+
+.FooterCardLis:hover{
+    color: green;
+    font-size: 16px;
+}
+
+.FontAwesomeIconText{
+    padding-right: 3px;
+}
+
+.HeadingFooter{
+    color:  #1b1c1b;
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.CarImg{
+    height: 120px;
+    width: 300px;
+}
+
+.FooterContainer1{
+    background-color: #ffffff;
+    height: 7vh;
+    background-size: cover;
+    border-top: 1.5px solid grey;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.FooterContainer1 p{
+    color: #666262;
+    font-weight: 500;
+}
+
+.FooterContainer1 span{
+    color: green;
+    font-weight: 500;
+}
